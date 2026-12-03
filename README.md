@@ -15,11 +15,11 @@ I solved problems before creating this repository, so it does not include every 
 |---------|--------|
 | 800 | **31** |
 | 900 | **59** |
-|1000 | **54** |
+|1000 | **55** |
 |1100 | **2** |
 |1200 | **0** |
 
-**Total Problems Solved:** 145
+**Total Problems Solved:** 146
 
 ---
 
