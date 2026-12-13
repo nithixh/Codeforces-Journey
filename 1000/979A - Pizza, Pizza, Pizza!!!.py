@@ -6,19 +6,19 @@ Link: https://codeforces.com/problemset/problem/979/A
 Idea:
 The pizza must be divided into n + 1 equal slices.
 
-- If the number of slices is even, each straight cut
-  through the center creates 2 equal slices.
-  So, cuts needed = (n + 1) // 2.
-
-- If the number of slices is odd, we need one cut
+- If n = 0, only one slice is needed, so 0 cuts.
+- If the number of slices is even, diametric cuts
+  can create two equal slices each.
+- If the number of slices is odd, one cut is needed
   for each slice.
-  So, cuts needed = n + 1.
 
 """
 
 n = int(input())
 slices = n + 1
-if slices % 2 == 0:
+if n == 0:
+    print(0)
+elif slices % 2 == 0:
     print(slices // 2)
 else:
     print(slices)
