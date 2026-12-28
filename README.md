@@ -17,10 +17,10 @@ I solved problems before creating this repository, so it does not include every 
 | 900 | **59** |
 |1000 | **79** |
 |1100 | **2** |
-|1200 | **0** |
+|1200 | **1** |
 |1900 | **1** |
 
-**Total Problems Solved:** 172
+**Total Problems Solved:** 173
 
 ---
 
@@ -31,6 +31,8 @@ I solved problems before creating this repository, so it does not include every 
 0900/
 1000/
 1100/
+1200/
+1900/
 ...
 ```
 
